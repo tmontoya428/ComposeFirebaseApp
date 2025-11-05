@@ -45,6 +45,7 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
     implementation("com.google.firebase:firebase-analytics-ktx")
     implementation("com.google.firebase:firebase-database-ktx")
+    implementation("com.android.volley:volley:1.2.1")
 
     // --- Jetpack Compose ---
     implementation(libs.androidx.core.ktx)
